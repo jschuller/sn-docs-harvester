@@ -229,6 +229,9 @@ def _html(url: str) -> str:
         return r.read().decode("utf-8", errors="replace")
 
 
+# The site puts an AI-generated summary on each page. It is not documentation and can be wrong.
+_AI_SUMMARY = re.compile(r"<details\b[^>]*\bai-summary.*?</details\s*>", flags=re.DOTALL | re.IGNORECASE)
+
 T = TypeVar("T")
 
 
@@ -420,6 +423,7 @@ def harvest(map_id: str, output_path: str, subtree_id: str | None = None, verbos
                 break
             continue
         streak = 0
+        html = _AI_SUMMARY.sub("", html)
         if not html or len(html.strip()) < 50:
             skipped += 1
             continue

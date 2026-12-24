@@ -475,3 +475,19 @@ def test_fallback_pre_in_a_table_cell_is_inline_code(fallback_harvest: ModuleTyp
 def test_fallback_nul_in_page_text_does_not_crash(fallback_harvest: ModuleType) -> None:
     html = "<p>bad \x00PRE7\x00 input</p><pre>x</pre>"
     assert fallback_harvest.html_to_md(html) == "bad PRE7 input\n\n```\nx\n```"
+
+
+def test_ai_summary_is_left_out_of_the_output(
+    monkeypatch: pytest.MonkeyPatch, sleeps: list[float], tmp_path: Path
+) -> None:
+    summary = (
+        '<details class="ai-summary-container">\n<summary class="summarize-button">Summarize</summary>'
+        "<p>Generated text naming sncmdbgenai</p></details>"
+    )
+    body = "<details><summary>Example</summary><p>Documented details stay in the output, as before.</p></details>"
+    monkeypatch.setattr(harvest, "_html", html_from({"intro": [f"<h1>Intro</h1>{summary}{body}"]}))
+    out = tmp_path / "out.md"
+    assert run_main(monkeypatch, "--map-id", MAP_ID, "--subtree", "intro", "-o", str(out)) == 0
+    text = out.read_text(encoding="utf-8")
+    assert "sncmdbgenai" not in text and "Summarize" not in text
+    assert "Documented details stay" in text
