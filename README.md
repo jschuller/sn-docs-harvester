@@ -63,6 +63,7 @@ The skill definition Claude reads is [`SKILL.md`](SKILL.md).
   still fails is listed on stderr and left as a `<!-- missing: CONTENT_ID TITLE -->` line in the output, and the run
   exits 1; a 404 is logged and skipped. After 5 failed topics in a row the harvest stops, and the topics it did
   not attempt are marked missing too.
+- The site's AI-generated page summaries are left out of the output: they are not documentation and can be wrong.
 - The API path is `/docs/api/khub/` — `/api/khub/` returns 403.
 - Every map exists in six locales, and non-English maps often keep English titles. Search keeps only `--lang`
   (default `en-US`) maps; an explicit `--map-id` in another locale triggers a warning.
