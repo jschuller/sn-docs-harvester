@@ -25,7 +25,7 @@ khub API. **No authentication required.** Works from plain Python on any surface
 
 **Base URL:** `https://www.servicenow.com/docs/api/khub`
 
-> **CRITICAL:** Path is `/docs/api/khub/`, NOT `/api/khub/`.
+The path starts with `/docs`: `/api/khub/` without it returns 403.
 
 | Method | Endpoint | Purpose |
 |--------|----------|---------|
