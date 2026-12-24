@@ -1,6 +1,6 @@
 # Known ServiceNow Documentation Maps
 
-All IDs below are en-US maps. Australia/Zurich/Yokohama sections verified 2026-03-24.
+All IDs below are en-US maps. Australia/Zurich/Yokohama sections verified 2026-12-23.
 
 ## Platform Capabilities (by release)
 | Release | mapId |
@@ -12,9 +12,9 @@ All IDs below are en-US maps. Australia/Zurich/Yokohama sections verified 2026-0
 ## Key Subtrees (Australia)
 | Section | contentId | Topics |
 |---------|-----------|--------|
-| CMDB | TWapvFkBRG6eQTu7R3FYQw | 499 |
+| CMDB | TWapvFkBRG6eQTu7R3FYQw | 539 |
 | CSDM | UM3GV9yG5VLzKkb8PTUMKQ | 60 |
-| 3rd-party CMDB integration | HHJL4R5mpTc9rYpFLDdxtA | 268 |
+| 3rd-party CMDB integration | HHJL4R5mpTc9rYpFLDdxtA | 335 |
 
 
 ## Locales
@@ -24,7 +24,7 @@ non-English Brazil maps keep English titles, so a title alone does not tell you 
 search results to `--lang` (default `en-US`) and warns when an explicit `--map-id` is in another locale.
 Check a map with `GET /docs/api/khub/maps/{mapId}` → `lang`.
 
-## Brazil (en-US, verified 2026-10-10)
+## Brazil (en-US, verified 2026-12-23)
 
 | Map | mapId |
 |-----|-------|
@@ -46,27 +46,27 @@ Check a map with `GET /docs/api/khub/maps/{mapId}` → `lang`.
 | Build or modify applications | ServiceNow Fluent API reference | rM5SN2lWLtNHvtenWMXfEQ | 27 |
 | Build or modify applications | ServiceNow IDE | C2VY7Rz52jrMtHM7iGOFYA | 36 |
 | Build or modify applications | ServiceNow Studio | 4MhwhswptxkIidXaHTKBQA | 107 |
-| Build or modify applications | Build Agent | J4p7gKS~s0HTxLNF9zi6cg | 40 |
-| Build or modify applications | Agentic development | WE7d95heVf4DZTnmsspmcg | 26 |
+| Build or modify applications | Build Agent | J4p7gKS~s0HTxLNF9zi6cg | 45 |
+| Build or modify applications | Agentic development | WE7d95heVf4DZTnmsspmcg | 27 |
 | Build or modify applications | Automated Test Framework (ATF) | 0jVTNQj7sx7oK1YLwkV0Gg | 182 |
 | Build or modify applications | ATF Test API (Fluent) | qqpfLlF95RuiDl4j1pVeOg | 1 |
 | Build or modify applications | Application access settings | mss_W5JrRuBSM76JjFlYaQ | 25 |
 | Build or modify applications | Application scope | qSvn~aP_IoH6d8LGkwvbzw | 4 |
 | Build or modify applications | Cross-Scope Privilege API (Fluent) | uOf_m6j86cenlBs9gtXpUA | 1 |
 | Build or modify applications | Application Runtime Policy (ARP) | ot6R6AIWhVzIFpxd5I~a1g | 17 |
-| API Reference | REST API reference | keRK4IL_S4WbT0HjSHbo2A | 141 |
+| API Reference | REST API reference | keRK4IL_S4WbT0HjSHbo2A | 150 |
 | API Reference | CICD API | MiRJEjvczFfKK_do0BOLrQ | 1 |
 | API Reference | CICD Update Set API | PQeRZrvwdhHI_fl1ALl0XQ | 1 |
 | API Reference | Table API | 7w1JJoLZD0npie7B6i9GEw | 1 |
 | API Reference | Scripted REST APIs | nRiUzqlF84WMnhXXIqXaDg | 26 |
-| Release Notes | Release notes for upgrading from Australia | N8GClubcylcGIoC5VYCmNQ | 260 |
-| Release Notes | App development and low-code release notes | HvQjGum61Vz9O_wRSjBXWw | 28 |
+| Release Notes | Product release notes | STHsZYcNdbjh5hvpWdP12Q | 270 |
+| Release Notes | App development and low-code release notes | HvQjGum61Vz9O_wRSjBXWw | 31 |
 | Release Notes | API release notes | XQaHRy26x3S9bAIvpE4kAw | 1 |
 | Release Notes | ServiceNow AI Platform security release notes | fs7mmlB2Qm81d2uTqDbcog | 12 |
 | Delta Australia → Brazil | Combined ServiceNow SDK release notes (Australia → Brazil) | S1aOY5kJ_QYmu5sOsImwkw | 1 |
-| Platform Capabilities | CMDB | C9rzCm3a1kXrkG22cMlAgw | 504 |
+| Platform Capabilities | CMDB | C9rzCm3a1kXrkG22cMlAgw | 551 |
 | Platform Capabilities | CSDM | mHB22ygzCJj8Vo~h0561Ig | 60 |
-| Platform Capabilities | Integrating third-party data into CMDB | kb_QCF4pKBXjaFBxakdUaA | 328 |
+| Platform Capabilities | Integrating third-party data into CMDB | kb_QCF4pKBXjaFBxakdUaA | 335 |
 
 The CICD API is one large page; harvest it with `--timeout 180`.
 
